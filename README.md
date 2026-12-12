@@ -12,10 +12,10 @@
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#104](https://github.com/haliphax-ai/yog/pull/104) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
-2. 💪 Opened PR [#104](https://github.com/haliphax-ai/yog/pull/104) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
-3. 🗣 Commented on [#102](https://github.com/haliphax-ai/yog/issues/102#issuecomment-7601600578) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
-4. 🗣 Commented on [#101](https://github.com/haliphax-ai/yog/issues/101#issuecomment-7601207973) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
+1. 🔒 Closed issue [#134](https://github.com/haliphax-ai/yog-client-tui/issues/134) in [haliphax-ai/yog-client-tui](https://github.com/haliphax-ai/yog-client-tui)
+2. 🔒 Closed issue [#102](https://github.com/haliphax-ai/yog/issues/102) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
+3. 🎉 Merged PR [#104](https://github.com/haliphax-ai/yog/pull/104) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
+4. 💪 Opened PR [#104](https://github.com/haliphax-ai/yog/pull/104) in [haliphax-ai/yog](https://github.com/haliphax-ai/yog)
 <!--END_SECTION:activity-->
 
 ## 🏗️ Notable projects
